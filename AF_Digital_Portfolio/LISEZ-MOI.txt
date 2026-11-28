@@ -1,0 +1,18 @@
+AF DIGITAL — PORTFOLIO D'ABSA FALL (version complète)
+
+LANCER LE SITE
+  Double-clique sur index.html (aucune installation nécessaire).
+
+PERSONNALISER (un seul endroit : le début de script.js, bloc CONFIG)
+  email        -> ton adresse email (active le bouton, le formulaire et la copie en un clic)
+  cv           -> nom du PDF de ton CV (mets le fichier dans le même dossier)
+  photo        -> nom de ta photo (remplace le monogramme AF)
+  formEndpoint -> optionnel : URL Formspree pour recevoir les messages directement
+  projects     -> liens "repo" / "demo" de chaque projet
+Tout champ laissé vide est automatiquement caché : aucun faux lien n'apparaît.
+
+PUBLIER GRATUITEMENT
+  Netlify Drop (app.netlify.com/drop) : glisse le dossier. Ou GitHub Pages.
+
+FICHIERS
+  index.html : contenu | style.css : apparence et responsive | script.js : comportement et CONFIG
